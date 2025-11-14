@@ -1,0 +1,9 @@
+# APK files (too large for git)
+instagram_clone_apks/
+surfshark/
+
+# Git ignore common files
+*.swp
+*.swo
+*~
+.DS_Store
